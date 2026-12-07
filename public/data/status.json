@@ -1,35 +1,35 @@
 {
-  "lastSuccessfulRun": "2026-12-06T10:40:15.471Z",
-  "lastRun": "2026-12-06T10:40:15.471Z",
+  "lastSuccessfulRun": "2026-12-07T11:52:22.971Z",
+  "lastRun": "2026-12-07T11:52:22.971Z",
   "sources": [
     {
       "sourceId": "bibliotheek-utrecht",
       "sourceName": "Bibliotheek Utrecht",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T17:08:50.371Z",
-      "fetched": 194
+      "fetched": 195
     },
     {
       "sourceId": "comedyhuis",
       "sourceName": "Comedyhuis",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-11-17T10:46:57.003Z",
-      "fetched": 11,
-      "notes": "11 shows van 70 in de agenda"
+      "fetched": 13,
+      "notes": "13 shows van 78 in de agenda"
     },
     {
       "sourceId": "handmatig",
       "sourceName": "Alternatief verzameld",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T11:32:13.128Z",
       "fetched": 19
     },
@@ -49,8 +49,8 @@
       "sourceName": "Jaarbeurs",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T17:08:50.371Z",
       "fetched": 9,
       "notes": "9 publieksevenementen van 28 (3 voor gezinnen), 9 met details"
@@ -60,8 +60,8 @@
       "sourceName": "Kasteel de Haar",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T17:08:50.371Z",
       "fetched": 8,
       "notes": "13 agenda-items"
@@ -71,8 +71,8 @@
       "sourceName": "Máximapark",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T13:02:47.272Z",
       "fetched": 1
     },
@@ -81,19 +81,19 @@
       "sourceName": "Pathé",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T12:46:21.891Z",
-      "fetched": 6,
-      "notes": "6 kinderfilms en Kleuterbios-dagen"
+      "fetched": 5,
+      "notes": "5 kinderfilms en Kleuterbios-dagen"
     },
     {
       "sourceId": "podium-hoge-woerd",
       "sourceName": "Podium Hoge Woerd",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
       "fetched": 9
     },
@@ -102,10 +102,10 @@
       "sourceName": "Podium Sprits",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
-      "fetched": 40,
+      "fetched": 49,
       "notes": "27 producties in het programma"
     },
     {
@@ -113,11 +113,11 @@
       "sourceName": "Stadsschouwburg Utrecht",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
-      "fetched": 202,
-      "notes": "202 voorstellingen, 150 productiepagina's"
+      "fetched": 204,
+      "notes": "204 voorstellingen, 150 productiepagina's"
     },
     {
       "sourceId": "tivolivredenburg",
@@ -133,29 +133,29 @@
       "sourceName": "UITagenda Utrecht",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-22T04:29:50.967Z",
-      "fetched": 473
+      "fetched": 459
     },
     {
       "sourceId": "utrecht-natuurlijk",
       "sourceName": "Utrecht Natuurlijk",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
-      "fetched": 52,
-      "notes": "52 activiteiten"
+      "fetched": 53,
+      "notes": "53 activiteiten"
     },
     {
       "sourceId": "vaste-plekken",
       "sourceName": "Vaste plekken",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-06T10:27:18.958Z",
-      "lastSuccess": "2026-12-06T10:27:18.958Z",
+      "lastAttempt": "2026-12-07T11:38:40.451Z",
+      "lastSuccess": "2026-12-07T11:38:40.451Z",
       "firstSuccess": "2026-10-22T12:20:02.073Z",
       "fetched": 33,
       "notes": "33 vaste plekken"
@@ -169,11 +169,11 @@
     }
   ],
   "totals": {
-    "active": 1151,
-    "added": 3,
-    "updated": 104,
-    "cancelled": 3,
-    "expired": 29,
-    "merged": 125
+    "active": 1142,
+    "added": 18,
+    "updated": 64,
+    "cancelled": 4,
+    "expired": 27,
+    "merged": 124
   }
 }
