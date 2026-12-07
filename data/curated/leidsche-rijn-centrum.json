@@ -1,6 +1,6 @@
 {
   "meta": {
-    "collectedAt": "2026-11-16T23:21:37Z",
+    "collectedAt": "2026-12-07T23:15:22Z",
     "collectedBy": "Claude (geplande taak: elke dinsdag 00:00 vervangen)",
     "method": "Evenementen van leidscherijncentrum.nl (Nieuws & Events en de evenementpagina's), zonder winkelopeningen. De nachtelijke update van GitHub kan deze site niet bereiken (time-out).",
     "note": "Niet met de hand bewerken: wijzigingen worden dinsdag overschreven."
@@ -10,23 +10,47 @@
       "sourceName": "Leidsche Rijn Centrum",
       "venueName": "Leidsche Rijn Centrum",
       "locality": "Leidsche Rijn Centrum",
-      "checkedAt": "2026-11-16T23:21:37Z",
+      "checkedAt": "2026-12-07T23:15:22Z",
       "indoor": "buiten",
-      "sourceEventId": "lrc-slidesche-rijn",
       "url": "https://leidscherijncentrum.nl/events/slidesche-rijn/",
       "title": "Slidesche Rijn",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "allDay": true,
       "audiences": [
+        "gezin",
         "kinderen",
-        "gezin"
+        "volwassenen"
       ],
       "kind": "Kerst",
+      "summary": "Winters weekend in het centrum met een 9 meter hoge rodelbaan, een rit met paard en koets door het winkelgebied, een zweefmolen, de Kerstman en winterchalets op het Brusselplein.",
       "extraUncertainties": [
-        "Programma, tijden en prijs nog niet vermeld"
+        "Prijs niet vermeld"
       ],
-      "confidence": "laag"
+      "confidence": "middel",
+      "sourceEventId": "lrc-slidesche-rijn",
+      "start": "2026-12-19T12:00",
+      "end": "2026-12-19T19:00"
+    },
+    {
+      "sourceName": "Leidsche Rijn Centrum",
+      "venueName": "Leidsche Rijn Centrum",
+      "locality": "Leidsche Rijn Centrum",
+      "checkedAt": "2026-12-07T23:15:22Z",
+      "indoor": "buiten",
+      "url": "https://leidscherijncentrum.nl/events/slidesche-rijn/",
+      "title": "Slidesche Rijn",
+      "audiences": [
+        "gezin",
+        "kinderen",
+        "volwassenen"
+      ],
+      "kind": "Kerst",
+      "summary": "Winters weekend in het centrum met een 9 meter hoge rodelbaan, een rit met paard en koets door het winkelgebied, een zweefmolen, de Kerstman en winterchalets op het Brusselplein.",
+      "extraUncertainties": [
+        "Prijs niet vermeld"
+      ],
+      "confidence": "middel",
+      "sourceEventId": "lrc-slidesche-rijn-zondag",
+      "start": "2026-12-20T12:00",
+      "end": "2026-12-20T17:00"
     }
   ]
 }
