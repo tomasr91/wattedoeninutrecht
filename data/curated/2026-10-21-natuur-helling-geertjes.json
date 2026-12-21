@@ -20,67 +20,7 @@
       ],
       "kind": "Kinderboerderij",
       "estimatedMinMonths": 12,
-      "openingNote": "Wo t/m za 10:00–17:00, zo 11:00–17:00; van 26 okt t/m 20 feb op ma en di gesloten",
-      "extraUncertainties": [
-        "De agenda van de hoeve bevat deels data van vorig jaar; alleen data die kloppen met de kalender van 2026 zijn overgenomen",
-        "Prijs niet vermeld",
-        "Een andere pagina van de hoeve noemt vrijdag 11 en 18 december; de agenda en de kerstpagina noemen zondag 13 en 20 december"
-      ],
-      "sourceEventId": "geertjes-kerstsfeer-2026-12-13",
-      "url": "https://geertjeshoeve.nl/winter/kerstsfeerdagen/",
-      "title": "Kerstsfeerdag op Geertjes Hoeve",
-      "start": "2026-12-13",
-      "allDay": true,
-      "special": true,
-      "summary": "Warme chocolademelk, winterknutsels en kerststukjes maken.",
-      "checkedAt": "2026-12-07T23:15:22Z",
-      "confidence": "middel"
-    },
-    {
-      "sourceName": "Geertjes Hoeve",
-      "venueName": "Geertjes Hoeve",
-      "locality": "Haarzuilens",
-      "audiences": [
-        "kinderen",
-        "gezin"
-      ],
-      "categories": [
-        "natuur",
-        "feest"
-      ],
-      "kind": "Kinderboerderij",
-      "estimatedMinMonths": 12,
-      "openingNote": "Wo t/m za 10:00–17:00, zo 11:00–17:00; van 26 okt t/m 20 feb op ma en di gesloten",
-      "extraUncertainties": [
-        "De agenda van de hoeve bevat deels data van vorig jaar; alleen data die kloppen met de kalender van 2026 zijn overgenomen",
-        "Prijs niet vermeld",
-        "Een andere pagina van de hoeve noemt vrijdag 11 en 18 december; de agenda en de kerstpagina noemen zondag 13 en 20 december"
-      ],
-      "sourceEventId": "geertjes-kerstsfeer-2026-12-20",
-      "url": "https://geertjeshoeve.nl/winter/kerstsfeerdagen/",
-      "title": "Kerstsfeerdag op Geertjes Hoeve",
-      "start": "2026-12-20",
-      "allDay": true,
-      "special": true,
-      "summary": "Warme chocolademelk, winterknutsels en kerststukjes maken.",
-      "checkedAt": "2026-12-07T23:15:22Z",
-      "confidence": "middel"
-    },
-    {
-      "sourceName": "Geertjes Hoeve",
-      "venueName": "Geertjes Hoeve",
-      "locality": "Haarzuilens",
-      "audiences": [
-        "kinderen",
-        "gezin"
-      ],
-      "categories": [
-        "natuur",
-        "feest"
-      ],
-      "kind": "Kinderboerderij",
-      "estimatedMinMonths": 12,
-      "openingNote": "Elke dag open (ook ma en di), meestal 10:00–17:00 en zo 11:00–17:00; 25 dec en 1 jan gesloten, 31 dec tot 16:00",
+      "openingNote": "Elke dag open (ook ma en di), meestal 10:00–17:00 en zo 11:00–17:00; 25 dec en 1 jan gesloten, 26 dec 11:00–17:00, 31 dec tot 16:00",
       "extraUncertainties": [
         "De agenda van de hoeve bevat deels data van vorig jaar; alleen data die kloppen met de kalender van 2026 zijn overgenomen"
       ],
@@ -93,9 +33,65 @@
       "ongoing": true,
       "special": true,
       "summary": "In de kerstvakantie dagelijks open met winterspeurtocht, marshmallows en speelhoek.",
-      "checkedAt": "2026-12-07T23:15:22Z",
+      "checkedAt": "2026-12-21T23:27:43Z",
       "confidence": "middel",
-      "priceText": "Winterspeurtocht € 3 p.p.; ponyrijden en geitjes voeren € 2 p.p.; marshmallows € 1,50; varkens borstelen en strobaan gratis"
+      "priceText": "Winterspeurtocht € 3,50 p.p.; ponyrijden en geitjes voeren € 2 p.p.; marshmallows € 1,50; varkens borstelen en strobaan gratis"
+    },
+    {
+      "sourceName": "Geertjes Hoeve",
+      "venueName": "Geertjes Hoeve",
+      "locality": "Haarzuilens",
+      "audiences": [
+        "kinderen",
+        "gezin"
+      ],
+      "categories": [
+        "natuur",
+        "feest"
+      ],
+      "kind": "Kinderboerderij",
+      "estimatedMinMonths": 12,
+      "sourceEventId": "geertjes-voorjaarsfeest-2027-03-13",
+      "url": "https://geertjeshoeve.nl/info/agenda/voorjaarsfeest/",
+      "title": "Voorjaarsfeest op Geertjes Hoeve",
+      "start": "2027-03-13T10:00",
+      "end": "2027-03-13T17:00",
+      "special": true,
+      "summary": "Lammetjes de fles geven, ponyrijden, geiten voeren, schminken, muffins versieren en knutselen; een ballonnenclown (gratis).",
+      "extraUncertainties": [
+        "De pagina noemt geen jaartal; 13 en 14 maart vallen in 2027 op zaterdag en zondag, zoals de openingstijden aangeven",
+        "Prijzen niet vermeld (behalve de ballonnenclown: gratis)"
+      ],
+      "checkedAt": "2026-12-21T23:27:43Z",
+      "confidence": "middel"
+    },
+    {
+      "sourceName": "Geertjes Hoeve",
+      "venueName": "Geertjes Hoeve",
+      "locality": "Haarzuilens",
+      "audiences": [
+        "kinderen",
+        "gezin"
+      ],
+      "categories": [
+        "natuur",
+        "feest"
+      ],
+      "kind": "Kinderboerderij",
+      "estimatedMinMonths": 12,
+      "sourceEventId": "geertjes-voorjaarsfeest-2027-03-14",
+      "url": "https://geertjeshoeve.nl/info/agenda/voorjaarsfeest/",
+      "title": "Voorjaarsfeest op Geertjes Hoeve",
+      "start": "2027-03-14T11:00",
+      "end": "2027-03-14T17:00",
+      "special": true,
+      "summary": "Lammetjes de fles geven, ponyrijden, geiten voeren, schminken, muffins versieren en knutselen; een ballonnenclown (gratis).",
+      "extraUncertainties": [
+        "De pagina noemt geen jaartal; 13 en 14 maart vallen in 2027 op zaterdag en zondag, zoals de openingstijden aangeven",
+        "Prijzen niet vermeld (behalve de ballonnenclown: gratis)"
+      ],
+      "checkedAt": "2026-12-21T23:27:43Z",
+      "confidence": "middel"
     }
   ]
 }
