@@ -1,36 +1,35 @@
 {
-  "lastSuccessfulRun": "2026-12-22T09:10:26.084Z",
-  "lastRun": "2026-12-22T09:10:26.084Z",
+  "lastSuccessfulRun": "2026-12-23T09:04:14.761Z",
+  "lastRun": "2026-12-23T09:04:14.761Z",
   "sources": [
     {
       "sourceId": "bibliotheek-utrecht",
       "sourceName": "Bibliotheek Utrecht",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T17:08:50.371Z",
-      "fetched": 228
+      "fetched": 515
     },
     {
       "sourceId": "comedyhuis",
       "sourceName": "Comedyhuis",
       "enabled": true,
-      "ok": false,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T04:11:00.953Z",
+      "ok": true,
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-11-17T10:46:57.003Z",
-      "failingSince": "2026-12-22T08:59:12.175Z",
-      "fetched": 3,
-      "error": "fetch failed: ECONNREFUSED (comedyhuis.nl/agenda-en-tickets/)"
+      "fetched": 2,
+      "notes": "2 shows van 21 in de agenda"
     },
     {
       "sourceId": "handmatig",
       "sourceName": "Alternatief verzameld",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T11:32:13.128Z",
       "fetched": 16
     },
@@ -50,42 +49,40 @@
       "sourceName": "Jaarbeurs",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T17:08:50.371Z",
-      "fetched": 10,
-      "notes": "10 publieksevenementen van 32 (1 voor gezinnen), 10 met details"
+      "fetched": 11,
+      "notes": "11 publieksevenementen van 33 (1 voor gezinnen), 11 met details"
     },
     {
       "sourceId": "kasteel-de-haar",
       "sourceName": "Kasteel de Haar",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T17:08:50.371Z",
-      "fetched": 0,
-      "notes": "0 agenda-items"
+      "fetched": 8,
+      "notes": "13 agenda-items"
     },
     {
       "sourceId": "maximapark",
       "sourceName": "Máximapark",
       "enabled": true,
-      "ok": false,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T04:11:00.953Z",
+      "ok": true,
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T13:02:47.272Z",
-      "failingSince": "2026-12-22T08:59:12.175Z",
-      "fetched": 5,
-      "error": "fetch failed: UND_ERR_SOCKET (maximapark.nl/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-22&end_date=2027-04-05%2023:59:59)"
+      "fetched": 4
     },
     {
       "sourceId": "pathe",
       "sourceName": "Pathé",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T12:46:21.891Z",
       "fetched": 21,
       "notes": "21 kinderfilms en Kleuterbios-dagen"
@@ -95,8 +92,8 @@
       "sourceName": "Podium Hoge Woerd",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
       "fetched": 8
     },
@@ -105,10 +102,10 @@
       "sourceName": "Podium Sprits",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
-      "fetched": 45,
+      "fetched": 46,
       "notes": "25 producties in het programma"
     },
     {
@@ -116,11 +113,11 @@
       "sourceName": "Stadsschouwburg Utrecht",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
-      "fetched": 202,
-      "notes": "202 voorstellingen, 152 productiepagina's"
+      "fetched": 204,
+      "notes": "204 voorstellingen, 153 productiepagina's"
     },
     {
       "sourceId": "tivolivredenburg",
@@ -136,30 +133,29 @@
       "sourceName": "UITagenda Utrecht",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-22T04:29:50.967Z",
-      "fetched": 432
+      "fetched": 447
     },
     {
       "sourceId": "utrecht-natuurlijk",
       "sourceName": "Utrecht Natuurlijk",
       "enabled": true,
-      "ok": false,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-21T08:59:35.428Z",
+      "ok": true,
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-21T12:24:45.061Z",
-      "failingSince": "2026-12-22T04:11:00.953Z",
-      "fetched": 53,
-      "error": "HTTP 403 (www.utrechtnatuurlijk.nl/activiteit-type/exposities/?view=upcoming)"
+      "fetched": 50,
+      "notes": "50 activiteiten"
     },
     {
       "sourceId": "vaste-plekken",
       "sourceName": "Vaste plekken",
       "enabled": true,
       "ok": true,
-      "lastAttempt": "2026-12-22T08:59:12.175Z",
-      "lastSuccess": "2026-12-22T08:59:12.175Z",
+      "lastAttempt": "2026-12-23T08:50:17.245Z",
+      "lastSuccess": "2026-12-23T08:50:17.245Z",
       "firstSuccess": "2026-10-22T12:20:02.073Z",
       "fetched": 33,
       "notes": "33 vaste plekken"
@@ -173,11 +169,11 @@
     }
   ],
   "totals": {
-    "active": 1108,
-    "added": 1,
-    "updated": 4,
-    "cancelled": 0,
-    "expired": 0,
-    "merged": 124
+    "active": 1406,
+    "added": 308,
+    "updated": 69,
+    "cancelled": 7,
+    "expired": 12,
+    "merged": 121
   }
 }
